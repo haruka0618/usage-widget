@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-06T19:33:21+09:00",
+    "updated_at":  "2026-12-08T19:48:22+09:00",
     "claude":  null,
     "codex":  {
                   "label":  "Codex",
                   "session_used_percent":  0,
                   "session_left_percent":  100,
-                  "session_resets_at":  null,
+                  "session_resets_at":  "2026-12-09T00:39:00+09:00",
                   "weekly_used_percent":  0,
                   "weekly_left_percent":  100,
                   "weekly_resets_at":  "2026-12-10T18:10:00+09:00"
